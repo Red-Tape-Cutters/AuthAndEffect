@@ -5,3 +5,5 @@ dependencies:
   - numpy
   - pip
   - pytest
+  - pandas
+  - pdfplumber
