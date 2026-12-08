@@ -7,3 +7,4 @@ dependencies:
   - pytest
   - pandas
   - pdfplumber
+  - ruff
