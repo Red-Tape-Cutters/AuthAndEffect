@@ -23,7 +23,7 @@ COUNT_KEYS = ["total_cases", "approved", "not_approved", "appeals_approved", "up
 def test_smoke_parse_pdf():
     """
     author: Helenqinn
-    reviewer: 
+    reviewer: xsu14159
     category: smoke test
     justification: make sure parse_pdf runs 
     """
@@ -33,7 +33,7 @@ def test_smoke_parse_pdf():
 def test_one_shot_pdf_shape():
     """
     author: Helenqinn
-    reviewer: 
+    reviewer: xsu14159
     category: one-shot test
     justification: the 2025 report has 63 contracts and 187 rows in total, starting with contract H0169 and ending with R7444.
     """
@@ -48,7 +48,7 @@ def test_one_shot_pdf_shape():
 def test_edge_parse_row_wrong_cell_count():
     """
     author: Helenqinn
-    reviewer: 
+    reviewer: xsu14159
     category: edge test
     justification: if pdfplumber splits or merges a column, a row arrives with the wrong number of cells
                 parse_row should raise instead of quietly putting values under the wrong column names
@@ -63,7 +63,7 @@ def test_edge_parse_row_wrong_cell_count():
 def test_pattern_counts_and_percents_agree():
     """
     author: Helenqinn
-    reviewer: 
+    reviewer: xsu14159
     category: pattern test
     justification: for every row in the report, approved + not approved must equal total cases, 
                 and each % must match its count divided by total cases, allowing for rounding to one decimal place
