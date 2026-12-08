@@ -7,8 +7,6 @@ from pathlib import Path
 import pytest
 
 from authandeffect.parser.uhc import (
-    ROW_KEYS,
-    parse_number,
     parse_pdf,
     parse_row,
     to_dataframe,
