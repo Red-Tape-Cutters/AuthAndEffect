@@ -80,7 +80,7 @@ def parse_items(text):
     missing = [item for item in ITEMS if item not in values]
     if missing:
         raise ValueError(f"scorecard is missing items {missing}")
-    return {ITEMS[item]: values[item] for item in ITEMS}
+    return {column: values[item] for item, column in ITEMS.items()}
 
 
 def parse_text(text):
