@@ -13,8 +13,8 @@ from authandeffect.parser.uhc import (
 )
 
 PDF_PATH = (
-    Path(__file__).parent.parent
-    / "design"
+    Path(__file__).parent
+    / "data"
     / "CMS-Interoperability-Medicare-Advantage-2025.pdf"
 )
 COUNT_KEYS = ["total_cases", "approved", "not_approved", "appeals_approved", "upheld"]
