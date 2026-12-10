@@ -19,7 +19,7 @@ PDF_PATH = (
 def test_smoke_parse_pdf():
     """
     author: xsu14159
-    reviewer: 
+    reviewer: Helenqinn, none_ionizing_opinions
     category: smoke test
     justification: make sure parse_pdf runs 
     """
@@ -28,7 +28,7 @@ def test_smoke_parse_pdf():
 def test_one_shot_pdf_shape():
     """
     author: xsu14159
-    reviewer: 
+    reviewer: Helenqinn, none_ionizing_opinions
     category: one-shot test
     justification: the H2593 scorecard has a 96.9% standard approvals, 85.7% approved after appeal, and 98.5% expedited approvals.
     """
@@ -41,7 +41,7 @@ def test_one_shot_pdf_shape():
 def test_edge_not_a_scorecard():
     """
     author: xsu14159
-    reviewer:
+    reviewer: Helenqinn, none_ionizing_opinions
     category: edge test
     justification: if the text does not contain a scorecard header, it should raise instead of returning an empty record
     """
@@ -51,7 +51,7 @@ def test_edge_not_a_scorecard():
 def test_pattern_approved_plus_denied():
     """
     author: xsu14159
-    reviewer:
+    reviewer: Helenqinn, none_ionizing_opinions
     category: pattern test
     justification: for both standard and expedited requests, approved percentage + denied must equal 100%
     """
