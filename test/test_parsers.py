@@ -4,9 +4,8 @@ HW3 tests for the UnitedHealthcare and Elevance Health parsers.
 import math
 from pathlib import Path
 
-import pytest
-
 import numpy as np
+import pytest
 
 from authandeffect.parser import elevance, uhc
 
@@ -140,7 +139,6 @@ def test_smoke_uhc_parse_number():
     (just picked one of the strings from the pdf)
     """
     uhc.parse_number("52.6%")
-    return
 
 def test_uhc_parse_number(): 
     """
@@ -150,5 +148,4 @@ def test_uhc_parse_number():
     justification: I am giving it specific string, like 52.6%, and I expect it to get rid of the % sign and give me the float 52.6.
     """
     np.testing.assert_allclose(uhc.parse_number("52.6%"), 52.6)
-    return
     
