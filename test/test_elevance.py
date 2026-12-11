@@ -16,19 +16,19 @@ PDF_PATH = (
     / "H2593-medicare-prior-auths-metrics.pdf"
 )
 
-def test_smoke_parse_pdf():
+def test_smoke_elevance_parse_pdf():
     """
     author: xsu14159
-    reviewer: Helenqinn, none_ionizing_opinions
+    reviewer: none_ionizing_opinions, Helenqinn
     category: smoke test
     justification: make sure parse_pdf runs 
     """
     parse_pdf(PDF_PATH)
 
-def test_one_shot_pdf_shape():
+def test_one_shot_elevance_pdf_shape():
     """
     author: xsu14159
-    reviewer: Helenqinn, none_ionizing_opinions
+    reviewer: none_ionizing_opinions, Helenqinn
     category: one-shot test
     justification: the H2593 scorecard has a 96.9% standard approvals, 85.7% approved after appeal, and 98.5% expedited approvals.
     """
@@ -38,20 +38,20 @@ def test_one_shot_pdf_shape():
     assert record["standard_approved_after_appeal_pct"] == 85.7
     assert record["expedited_approved_pct"] == 98.5
 
-def test_edge_not_a_scorecard():
+def test_edge_elevance_not_a_scorecard():
     """
     author: xsu14159
-    reviewer: Helenqinn, none_ionizing_opinions
+    reviewer: none_ionizing_opinions, Helenqinn
     category: edge test
     justification: if the text does not contain a scorecard header, it should raise instead of returning an empty record
     """
     with pytest.raises(ValueError):
         parse_text("this line does not start with a Scorecard:")
 
-def test_pattern_approved_plus_denied():
+def test_pattern_elevance_approved_plus_denied():
     """
     author: xsu14159
-    reviewer: Helenqinn, none_ionizing_opinions
+    reviewer: none_ionizing_opinions, Helenqinn
     category: pattern test
     justification: for both standard and expedited requests, approved percentage + denied must equal 100%
     """
