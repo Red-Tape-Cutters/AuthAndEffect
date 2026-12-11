@@ -4,6 +4,7 @@ HW3 tests for the UnitedHealthcare and Elevance Health parsers.
 import math
 from pathlib import Path
 
+import numpy as np
 import pytest
 
 from authandeffect.parser import elevance, uhc
@@ -128,3 +129,23 @@ def test_pattern_elevance_approved_plus_denied():
         denied = record[kind + "_denied_pct"]
         assert approved is not None and denied is not None, kind
         assert round(approved + denied, 1) == 100, kind
+
+def test_smoke_uhc_parse_number():
+    """
+    author: koufigar
+    reviewer: xsu14159, Helenqinn
+    category: smoke test on the UniteHealthcare parser
+    justification: to make sure the parse_number function in the uhc parser runs.
+    (just picked one of the strings from the pdf)
+    """
+    uhc.parse_number("52.6%")
+
+def test_uhc_parse_number(): 
+    """
+    author: koufigar
+    reviewer: xsu14159, Helenqinn
+    category: one shot test on the UniteHealthcare parser
+    justification: I am giving it specific string, like 52.6%, and I expect it to get rid of the % sign and give me the float 52.6.
+    """
+    np.testing.assert_allclose(uhc.parse_number("52.6%"), 52.6)
+    
