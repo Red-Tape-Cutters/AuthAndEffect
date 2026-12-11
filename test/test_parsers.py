@@ -22,7 +22,7 @@ ELEVANCE_PDF = (
 )
 
 
-def test_smoke_parse_pdf():
+def test_smoke_uhc_parse_pdf():
     """
     author: Helenqinn
     reviewer: xsu14159
@@ -32,7 +32,7 @@ def test_smoke_parse_pdf():
     uhc.parse_pdf(UHC_PDF)
 
 
-def test_one_shot_pdf_shape():
+def test_one_shot_uhc_pdf_shape():
     """
     author: Helenqinn
     reviewer: xsu14159
@@ -47,7 +47,7 @@ def test_one_shot_pdf_shape():
 
 
 
-def test_edge_parse_row_wrong_cell_count():
+def test_edge_uhc_parse_row_wrong_cell_count():
     """
     author: Helenqinn
     reviewer: xsu14159
@@ -62,7 +62,7 @@ def test_edge_parse_row_wrong_cell_count():
 
 
 
-def test_pattern_counts_and_percents_agree():
+def test_pattern_uhc_counts_and_percents_agree():
     """
     author: Helenqinn
     reviewer: xsu14159
