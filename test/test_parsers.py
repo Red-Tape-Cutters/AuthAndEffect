@@ -168,7 +168,6 @@ def test_pattern_uhc_parse_number():
     reviewer: xsu14159, Helenqinn
     category: pattern test on the UnitedHealthcare parser
     justification: I am decorating the number with a %, and expect to get the same number! Mixing it with negative and large values!
-    (Note: I struggled with coming up with this... I did so many iterations and asked Claude if this could be a pattern test but I asked to not just tell me! I write the idea but needed help with syntax at the end too!)
     """
     def check(number):
         cell = f"{number}%"
