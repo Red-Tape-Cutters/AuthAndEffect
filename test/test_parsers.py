@@ -134,7 +134,7 @@ def test_smoke_uhc_parse_number():
     """
     author: koufigar
     reviewer: xsu14159, Helenqinn
-    category: smoke test on the UniteHealthcare parser
+    category: smoke test on the UnitedHealthcare parser
     justification: to make sure the parse_number function in the uhc parser runs.
     (just picked one of the strings from the pdf)
     """
@@ -144,8 +144,34 @@ def test_uhc_parse_number():
     """
     author: koufigar
     reviewer: xsu14159, Helenqinn
-    category: one shot test on the UniteHealthcare parser
+    category: one shot test on the UnitedHealthcare parser
     justification: I am giving it specific string, like 52.6%, and I expect it to get rid of the % sign and give me the float 52.6.
     """
     np.testing.assert_allclose(uhc.parse_number("52.6%"), 52.6)
-    
+
+def test_edge_uhc_parse_number():
+    """
+    author: koufigar
+    reviewer: xsu14159, Helenqinn
+    category: edge test on the UnitedHealthcare parser
+    justification: to make sure that if I give it a "bad input", it will throw an error!
+      In the parse_number function that Ruihan wrote, if a cell is not in MISSING = {"", "N/A", "NaN"} and can't be converted to a float, it throws a
+      ValueError. "NA" is not in the MISSING set and the function doesnt recognize it as a missing value so it doesnt return None! This matters
+      because if a real report uses in a cell, parse_pdf would crash on the whole file instead of skipping one missing value
+    """
+    with pytest.raises(ValueError):
+        uhc.parse_number("NA")
+
+def test_pattern_uhc_parse_number():
+    """
+    author: koufigar
+    reviewer: xsu14159, Helenqinn
+    category: pattern test on the UnitedHealthcare parser
+    justification: I am decorating the number with a %, and expect to get the same number! Mixing it with negative and large values! 
+    """
+    def check(number):
+        cell = f"{number}%"
+        assert np.isclose(uhc.parse_number(cell), number)
+
+    for number in [-24, 2004]:
+        check(number)
