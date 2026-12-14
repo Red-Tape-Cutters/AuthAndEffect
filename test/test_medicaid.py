@@ -29,8 +29,8 @@ def by_type(path):
 
 
 # parsing all of test/data takes a few seconds, so only do it once
-@pytest.fixture(scope="module")
-def df():
+@pytest.fixture(name="df", scope="module")
+def fixture_df():
     """The combined table built from every PDF in test/data."""
     return medicaid.to_dataframe(medicaid.parse_folder(DATA))
 
@@ -177,7 +177,7 @@ def test_edge_medicare_reports_skipped():
     justification: we only want Medicaid; the Medicare Advantage reports look
         the same, so they must be skipped instead of added as "Medicaid"
     """
-    assert medicaid.parse_files(MEDICARE_PDFS) == []
+    assert not medicaid.parse_files(MEDICARE_PDFS)
 
 
 def test_pattern_counts_add_up(df):
