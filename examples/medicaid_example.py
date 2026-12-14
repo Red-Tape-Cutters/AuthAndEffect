@@ -33,7 +33,8 @@ def main():
     )
     print(summary.to_string(index=False))
 
-    out = DATA / "medicaid_pa_2025.csv"
+    out = Path("results") / "medicaid_pa_2025.csv"
+    out.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(out, index=False)
     print(f"saved {out}")
 
