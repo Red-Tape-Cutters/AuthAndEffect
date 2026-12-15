@@ -1,35 +1,23 @@
 """
-Parse Medicaid / CHIP prior authorization reports from three insurers into one table.
+Read the prior authorization reports of three major insurance companies into one table.
 
-The CMS Interoperability and Prior Authorization final rule (CMS-0057-F) makes
-Medicaid managed care plans publish prior authorization metrics every year, but
-each insurer picks its own layout. This module reads three of them:
+Notes on each insurer's 2025 reports:
 
-* UnitedHealthcare publishes one multi-page PDF
-  (``CMS-Interoperability-Medicaid-2025.pdf``). Every state plan gets three
-  table rows (Expedited, Standard, Total) holding counts and percentages.
-* Elevance Health (Wellpoint, Anthem, Healthy Blue, Amerigroup, Simply,
-  ...) publishes one "Scorecard" PDF per state (Indiana: per program), made of
-  numbered items holding percentages, days and sometimes counts. The numbering
-  differs between states (Wisconsin's 5a/5b are not Indiana's 5a/5b), so items
-  are recognised by their wording, not their number.
-* CVS Health (Aetna Better Health) publishes one 2-4 page report per state
-  (``2025_ABH<ST>_CMS_Web_Metrics-Provider.pdf``) with small tables of
-  "How many times this happened / Out of total / Percentage" for standard and
-  expedited requests, followed by a mean / median time table. Ohio's two
-  reports (OhioRISE and the Medicare-Medicaid plan H7172) use other layouts;
-  the same row reader handles all of them.
+* UnitedHealthcare publishes one PDF with multiple pages (9 pages in 2025).
+* Elevance Health (Wellpoint, Anthem, Healthy Blue, ...) publishes one PDF per state, and in some states one per program. The item numbering can differ between states, so the same number does not always mean the same metric.
+* CVS Health (Aetna Better Health) publishes one PDF per state, each 2-4 pages long. Each report has several small tables (standard, expedited, and review times).
 
-All three layouts are turned into the same long-format table: one row per
-(insurer, plan, request type), where request type is ``"standard"``,
-``"expedited"`` or ``"total"``. The columns are listed in :data:`COLUMNS`.
-A value an insurer does not report is ``None`` (``NaN`` in the DataFrame); it
-is never computed or guessed.
+The goal of this module is to turn these three different layouts into one table, with one row per insurer, plan and request type.
 
-Typical use::
+The request type is ``"standard"``, ``"expedited"`` or ``"total"``. 
+The columns are listed in :data:`COLUMNS`.
+A value an insurer does not report is ``None`` (``NaN`` in the DataFrame) and it is never computed or guessed.
+
+Example::
 
     from authandeffect.parser import medicaid
 
+    # data/medicaid holds the downloaded UHC, Elevance and Aetna PDFs
     records = medicaid.parse_folder("data/medicaid")
     df = medicaid.to_dataframe(records)
 """
@@ -41,6 +29,11 @@ from pathlib import Path
 import pandas as pd
 import pdfplumber
 
+
+""" 
+This is the schema of the output table!
+The less obvious ones are defined below.
+"""
 COLUMNS = [
     "insurer",
     "state",
@@ -66,16 +59,13 @@ COLUMNS = [
     "period_end",
     "source_file",
 ]
-"""list of str: Column order of the combined output table.
+"""
+``lob`` is one of "Medicaid", "CHIP", "Medicaid & CHIP", "Medicare-Medicaid(MMP)" or "Essential Plan (BHP)", the same values for every insurer.
+``appealed`` is the number of appeals. 
+``extended_approved`` is the number of requests approved after the review time was extended.
+``extended_base`` is the "out of" number the insurer divided by to get ``extended_approved_pct``.
 
-``lob`` is one of "Medicaid", "CHIP", "Medicaid & CHIP", "Medicare-Medicaid
-(MMP)" or "Essential Plan (BHP)", the same values for every insurer.
-``appealed`` is the number of appeals. ``extended_approved`` is the number of
-requests approved after the review time was extended, and ``extended_base`` is
-the "out of" number the insurer divided by to get ``extended_approved_pct``.
-Insurers use different bases (Aetna Texas: extended requests; Aetna
-Pennsylvania CHIP: all requests), so the counts are kept to let users recompute
-the rate one way for everyone.
+Insurers use different bases (Aetna Texas: extended requests; Aetna Pennsylvania CHIP: all requests), so the counts are kept to let users recompute the rate one way for everyone.
 """
 
 REQUEST_TYPES = ("standard", "expedited", "total")
@@ -92,9 +82,8 @@ AETNA = "CVS Health (Aetna)"
 class NotMedicaidError(ValueError):
     """Raised for a report that is valid but not about Medicaid (e.g. Medicare Advantage)."""
 
-# ---------------------------------------------------------------------------
+
 # UnitedHealthcare table layout
-# ---------------------------------------------------------------------------
 
 UHC_ROW_TYPES = {"Expedited": "expedited", "Standard": "standard", "Total": "total"}
 
@@ -118,14 +107,9 @@ UHC_PERIOD = re.compile(
     r"(?P<end>[A-Z][a-z]+\s+\d{1,2},\s*\d{4})"
 )
 
-# ---------------------------------------------------------------------------
 # Elevance scorecard layout
-# ---------------------------------------------------------------------------
 
-# Item numbers are NOT used to decide what an item means: Wisconsin uses 5a/5b
-# for "standard/expedited extended %" while Indiana uses 5a/5b for "number
-# extended / total requests". Each item is classified by its wording instead
-# (see classify_elevance_item).
+# Item numbers are NOT used to decide what an item means: Wisconsin uses 5a/5b for "standard/expedited extended %" while Indiana uses 5a/5b for "number extended / total requests". Each item is classified by its wording instead (see classify_elevance_item).
 
 # a scorecard must give these (request type, column) pairs to be usable
 ELEVANCE_REQUIRED = (
@@ -162,9 +146,7 @@ def _loose(label):
     return r"\s*".join(re.escape(ch) for ch in label if not ch.isspace())
 
 
-# Field labels are used as separators because values may contain commas
-# (e.g. "G0606 Anthem HP, LLC"), some scorecards drop the comma before
-# "Contracts", and pdfplumber sometimes splits a label ("MarketS tates").
+# Field labels are used as separators because values may contain commas (e.g. "G0606 Anthem HP, LLC"), some scorecards drop the comma before "Contracts", and pdfplumber sometimes splits a label ("MarketS tates").
 ELEVANCE_HEADER = re.compile(
     rf"{_loose('Scorecard')}\s*:\s*(?P<period_start>\d{{1,2}}/\d{{1,2}}/\d{{4}})\s*to\s*"
     rf"(?P<period_end>\d{{1,2}}/\d{{1,2}}/\d{{4}})\s*,?\s*"
@@ -177,9 +159,7 @@ ELEVANCE_HEADER = re.compile(
 
 SPANISH_SUFFIXES = ("_sp", "_es", "-sp", "-es")
 
-# ---------------------------------------------------------------------------
 # State names (used to read the state out of UHC plan names)
-# ---------------------------------------------------------------------------
 
 STATE_CODES = {
     "Alabama": "AL", "Alaska": "AK", "Arizona": "AZ", "Arkansas": "AR",
@@ -214,10 +194,7 @@ STATE_PATTERN = re.compile(
 )
 
 
-# ---------------------------------------------------------------------------
 # small helpers shared by both formats
-# ---------------------------------------------------------------------------
-
 
 def parse_number(cell):
     """
@@ -466,10 +443,8 @@ def detect_insurer(text):
     raise ValueError("not a UnitedHealthcare, Elevance or Aetna report")
 
 
-# ---------------------------------------------------------------------------
-# UnitedHealthcare
-# ---------------------------------------------------------------------------
 
+# UnitedHealthcare
 
 def split_uhc_row(cells):
     """
@@ -647,10 +622,7 @@ def parse_uhc_pdf(path):
     return records
 
 
-# ---------------------------------------------------------------------------
 # Elevance Health
-# ---------------------------------------------------------------------------
-
 
 def parse_elevance_header(text):
     """
@@ -898,26 +870,18 @@ def parse_elevance_pdf(path):
     return parse_elevance_text(text, source_file=Path(path).name)
 
 
-# ---------------------------------------------------------------------------
+
 # CVS Health (Aetna Better Health)
-# ---------------------------------------------------------------------------
-#
+
 # Aetna reports come in three variants, all handled by the same row reader:
-#
 # * the standard state template (TX, FL, KY, MD, MI, OK, PA CHIP, WV, VA):
-#   "Request approved 38,229 41,416 92.30%" under "Standard (non-urgent) /
-#   Expedited (urgent) Prior Authorization Requests" headings;
-# * OhioRISE (Ohio's children's behavioral health program): headings like
-#   "Prior Authorization: Standard (non-urgent)" and "Appeals: Expedited
-#   (urgent)", label words after the numbers ("159 309 51% Only After
-#   Appeal"), and a time table "Expedited 1 1 / Standard 4 3" in days;
-# * the Ohio Medicare-Medicaid plan (MMP, contract H7172): percentages only,
-#   and "none" for the extension metric.
+#   "Request approved 38,229 41,416 92.30%" under "Standard (non-urgent)/Expedited (urgent) Prior Authorization Requests" headings;
+# * OhioRISE (Ohio's children's behavioral health program): headings like "Prior Authorization: Standard (non-urgent)" and "Appeals: Expedited (urgent)", label words after the numbers ("159 309 51% Only After Appeal"), and a time table "Expedited 1 1 / Standard 4 3" in days;
+# * the Ohio Medicare-Medicaid plan (MMP, contract H7172): percentages only, and "none" for the extension metric.
 
 NUMBER = r"\d[\d,]*(?:\.\d+)?"
 
-# a section heading; the plain "Standard (non-urgent)" text only counts as a
-# heading when "Prior Authorization Requests" follows or a prefix comes before
+# a section heading; the plain "Standard (non-urgent)" text only counts as a heading when "Prior Authorization Requests" follows or a prefix comes before
 AETNA_HEADING = re.compile(
     r"(?P<prefix>Appeals: |Prior Authorization: )?"
     r"(?P<type>Standard \(non-urgent\)|Expedited \(urgent\))"
@@ -957,8 +921,7 @@ AETNA_PERIOD = re.compile(
 
 AETNA_TOTAL = re.compile(rf"Total Prior Authorizations Processed: ?({NUMBER})")
 
-# Programs whose report does not name the plan in its text:
-# lower-case key found in the file name or text -> (plan name, state)
+# Programs whose report does not name the plan in its text: lower-case key found in the file name or text -> (plan name, state)
 AETNA_PROGRAMS = {
     "ohiorise": ("Aetna Better Health of Ohio - OhioRISE", "OH"),
 }
@@ -1405,10 +1368,7 @@ def parse_aetna_pdf(path):
     return parse_aetna_text(text, source_file=Path(path).name)
 
 
-# ---------------------------------------------------------------------------
 # one entry point for all insurers
-# ---------------------------------------------------------------------------
-
 
 def parse_pdf(path):
     """
