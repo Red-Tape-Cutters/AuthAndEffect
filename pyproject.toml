@@ -3,7 +3,6 @@ name = "authandeffect"
 dynamic = ["version"]
 authors = [
 {name="Sharareh Koufigar", email="koufigar@uw.edu"},
-{name="David Ward", email="dward2@uw.edu"},
 {name="Ruihan Qin", email="rq33@uw.edu"},
 {name="Xiangyuan Su", email="xsu5@uw.edu"},
 ]
@@ -14,6 +13,7 @@ dependencies = [
 "numpy>=1.25",
 "pandas>=2.1",
 "pdfplumber>=0.11",
+"plotly>=5.0",
 ]
 classifiers = [
 "Programming Language :: Python :: 3",

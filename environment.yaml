@@ -7,4 +7,5 @@ dependencies:
   - pytest
   - pandas
   - pdfplumber
+  - plotly
   - ruff
