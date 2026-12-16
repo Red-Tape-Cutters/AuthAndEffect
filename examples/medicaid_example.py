@@ -1,13 +1,13 @@
 """
 Example: build one Medicaid prior authorization table from UHC, Elevance and Aetna PDFs.
 
-Before running, download the PDFs listed in ``design/medicaid_data_sources.md``
-into ``data/medicaid/`` (subfolders such as ``CVS_by_state/`` are fine). Then run::
+Before running, download the PDFs listed in ``doc/PA_Medicaid_CHIP_links.md``
+into ``data/medicaid/``. Then run:
 
     python examples/medicaid_example.py
 
 The script prints the combined table's size, the standard-request denial rate
-of every plan, and writes the table to ``data/medicaid_pa_2025.csv``.
+of every plan, and writes the table to ``results/medicaid_pa_2025.csv``.
 """
 from pathlib import Path
 
@@ -20,7 +20,7 @@ def main():
     """
     Parse every PDF under ``data/medicaid`` and save one CSV.
     Reads the PDFs, prints to the console and writes
-    ``data/medicaid_pa_2025.csv``.
+    ``results/medicaid_pa_2025.csv``.
     """
     df = medicaid.to_dataframe(medicaid.parse_folder(DATA / "medicaid"))
     print(f"{len(df)} rows from {df['source_file'].nunique()} files")
