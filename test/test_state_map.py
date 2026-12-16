@@ -1,12 +1,12 @@
 """
-Tests for authandeffect.state_map.
+Tests for authandeffect.visualization.state_map.
 """
 from pathlib import Path
 
 import pandas as pd
 import pytest
 
-from authandeffect import state_map
+from authandeffect.visualization import state_map
 
 RESULTS_CSV = Path(__file__).parent.parent / "results" / "medicaid_pa_2025.csv"
 

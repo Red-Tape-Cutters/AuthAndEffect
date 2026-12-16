@@ -17,7 +17,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from authandeffect import state_map
+from authandeffect.visualization import state_map
 
 RESULTS = Path("results")
 
@@ -27,8 +27,8 @@ def main():
     Make a denial-rate map and a median-decision-time map of standard requests.
 
     For each of the two metrics, prints the per-state table from
-    :func:`authandeffect.state_map.state_summary` and saves the map from
-    :func:`authandeffect.state_map.plot_state_map` as an interactive HTML
+    :func:`authandeffect.visualization.state_map.state_summary` and saves the map from
+    :func:`authandeffect.visualization.state_map.plot_state_map` as an interactive HTML
     page.
 
     Input
