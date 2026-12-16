@@ -29,7 +29,6 @@ from pathlib import Path
 import pandas as pd
 import pdfplumber
 
-
 """ 
 This is the schema of the output table!
 The less obvious ones are defined below.
