@@ -12,9 +12,9 @@ A note about us: none of the three of us are experts in health insurance or prio
 
 
 ## Team Members
-- **[Xiangyuan Su]**
-- **[Sharareh Koufigar]**
-- **[Ruihan Qin]**
+- **Xiangyuan Su**
+- **Sharareh Koufigar**
+- **Ruihan Qin**
 
 
 ## Use of AI Tools
