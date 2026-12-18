@@ -222,5 +222,6 @@ __marimo__/
 # Visual Studio Code
 .vscode/
 
-# ignore data folder in the root directory
-/data/
+# macOS Finder files and partial downloads from authandeffect.download
+.DS_Store
+*.part
