@@ -12,6 +12,7 @@ from authandeffect.parser import elevance, uhc
 UHC_PDF = (
     Path(__file__).parent
     / "data"
+    / "Hw3_only"
     / "CMS-Interoperability-Medicare-Advantage-2025.pdf"
 )
 COUNT_KEYS = ["total_cases", "approved", "not_approved", "appeals_approved", "upheld"]
@@ -19,6 +20,7 @@ COUNT_KEYS = ["total_cases", "approved", "not_approved", "appeals_approved", "up
 ELEVANCE_PDF = (
     Path(__file__).parent
     / "data"
+    / "Hw3_only"
     / "H2593-medicare-prior-auths-metrics.pdf"
 )
 
