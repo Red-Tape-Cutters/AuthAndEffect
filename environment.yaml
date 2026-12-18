@@ -5,6 +5,7 @@ dependencies:
   - numpy
   - pip
   - pytest
+  - pytest-cov
   - pandas
   - pdfplumber
   - plotly
