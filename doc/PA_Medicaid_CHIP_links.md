@@ -2,23 +2,18 @@
 
 ## 1. UnitedHealthcare Community Plan
 
-### 1.1 CMS-0057-F metrics (all states in one PDF)
+*Here’s the navigation path, just for fun:uhc.com → scroll to footer → Legal → scroll halfway down to "CMS Interoperability and Prior Authorization Final Rule" → "Learn about this rule and how prior authorization works" → scroll to the bottom of a long page → pick 1 of 4 plan types (Medicaid) → "View Medicaid plan reports (pdf)"*
 
+Note: for UHC, all states are in one PDF! Yay!
 - [CMS-Interoperability-Medicaid-2025.pdf](https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicaid-2025.pdf)
-- Source page: [UHC Medicaid prior authorization](https://www.uhc.com/legal/cms-interoperability-prior-authorization/medicaid)
 
-### 1.2 State-mandated PA reports
 
-- Washington: [WA-UHCCP-PA-Summary-2026.pdf](https://www.uhcprovider.com/content/dam/provider/docs/public/commplan/wa/prior-authorization/WA-UHCCP-PA-Summary-2026.pdf)
-- Michigan: [MI-UHCCP-PA-Summary-2025.pdf](https://www.uhcprovider.com/content/dam/provider/docs/public/commplan/mi/prior-authorization/MI-UHCCP-PA-Summary-2025.pdf)
-- Mississippi: [MS-2025-UHC-Prior-Authorization-Data.pdf](https://www.uhcprovider.com/content/dam/provider/docs/public/commplan/ms/prior-authorization-and-notification/MS-2025-UHC-Prior-Authorization-Data.pdf)
-- Virginia: [VA-UHCCP-2025-Prior-Auth-Summary.pdf](https://www.uhcprovider.com/content/dam/provider/docs/public/commplan/va/prior-authorization-and-notification/VA-UHCCP-2025-Prior-Auth-Summary.pdf)
-- Indiana: [Indiana-SEA480-Prior-Auth-Activity-2025.pdf](https://www.uhcprovider.com/content/dam/provider/docs/public/commplan/in/priorauth/Indiana-SEA480-Prior-Auth-Activity-2025.pdf)
-- Texas: [TX-UHCCP-PAAR-Results-final-2026.pdf](https://www.uhcprovider.com/content/dam/provider/docs/public/commplan/tx/prior-auth/TX-UHCCP-PAAR-Results-final-2026.pdf) · [TX-UHCCP-PAAR-Results-2026.pdf](https://www.uhcprovider.com/content/dam/provider/docs/public/commplan/tx/prior-auth/TX-UHCCP-PAAR-Results-2026.pdf)
 
 ## 2. Elevance Health
+*Navigate path: anthem.com → Medicaid Plans → select the state (CA), which bounces you to a different domain (mss.anthem.com), then scroll all the way down to the footer: under "Tools and resources" there's a "Prior Authorization Metrics" PDF in English and Spanish!*
 
 - California (Anthem Blue Cross): [ca_medicaid_priorauthsmetrics.pdf](https://mss.anthem.com/california-medicaid/ca_medicaid_priorauthsmetrics.pdf)
+
 - District of Columbia (Wellpoint): [dc_medicaid_chip_priorauthsmetrics.pdf](https://www.wellpoint.com/content/dam/digital/wellpoint/documents/medicaid/district-of-columbia/dc_medicaid_chip_priorauthsmetrics.pdf)
 - Iowa (Wellpoint): [ia_medicaid_chip_priorauthsmetrics.pdf](https://www.wellpoint.com/content/dam/digital/wellpoint/documents/medicaid/Iowa/ia_medicaid_chip_priorauthsmetrics.pdf)
 - Indiana (Anthem): [Hoosier Care Connect](https://www.anthem.com/content/dam/digital/docs/anthem/medicaid/in/in_PAMetrics_HCC_EN.pdf) · [Hoosier Healthwise](https://www.anthem.com/content/dam/digital/docs/anthem/medicaid/in/in_PAMetrics_HHW_EN.pdf) · [Healthy Indiana Plan](https://www.anthem.com/content/dam/digital/docs/anthem/medicaid/in/in_PAMetrics_HIP_EN.pdf) · [PathWays for Aging](https://www.anthem.com/content/dam/digital/docs/anthem/medicaid/in/in_PAMetrics_Pathways_EN.pdf)
@@ -35,6 +30,8 @@
 - West Virginia (Wellpoint): [wv_medicaid_chip_priorauthsmetrics.pdf](https://www.wellpoint.com/content/dam/digital/wellpoint/documents/medicaid/west-virginia/wv_medicaid_chip_priorauthsmetrics.pdf)
 
 ## 3. CVS Health — Aetna Better Health
+
+*Navigate path:* aetnabetterhealth.com → Medicaid → select the state,→ click "Provider site", then scroll all the way down to the footer and you'll see the "2025 Auth and Appeals Metrics (PDF)" hiding down there! *
 
 > Each state posts a **Provider** and a **Member** version. The metric tables are identical (checked on Texas: same counts, totals and percentages). The Provider version adds a "2025 Key Highlights" box (total PAs processed, share of observation stays, % of decisions on time), so we use the **Provider version** for parsing; the Member version is a plain-language copy for members.
 
