@@ -18,8 +18,8 @@ AETNA_VA_PDF = DATA / "2025_ABHVA_CMS_Web_Metrics-Member and Provider.pdf"
 AETNA_OHIORISE_PDF = DATA / "OhioRise-FinalPDF.pdf"
 AETNA_OH_MMP_PDF = DATA / "abhoh_PA_metric_reporting_template_MA_v3_Approved_H7172.pdf"
 MEDICARE_PDFS = [
-    DATA / "CMS-Interoperability-Medicare-Advantage-2025.pdf",
-    DATA / "H2593-medicare-prior-auths-metrics.pdf",
+    DATA / "Hw3_only"/ "CMS-Interoperability-Medicare-Advantage-2025.pdf",
+    DATA / "Hw3_only" / "H2593-medicare-prior-auths-metrics.pdf",
 ]
 
 
