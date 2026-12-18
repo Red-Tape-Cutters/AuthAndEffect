@@ -1,4 +1,112 @@
 insurer,state,plan_name,lob,request_type,total_requests,approved,approved_pct,denied,denied_pct,approved_after_appeal,approved_after_appeal_pct,appealed,upheld,upheld_pct,extended_approved,extended_base,extended_approved_pct,mean_days,median_days,period_start,period_end,source_file
+CVS Health (Aetna),FL,Aetna Better Health of Florida,Medicaid,standard,43074.0,33435.0,77.62,9639.0,22.38,432.0,24.33,1775.0,,,600.0,1513.0,39.66,3.05,2.0,2025-01-01,2025-12-31,2025_ABHFL_CMS_Web_Metrics_Provider_V2.pdf
+CVS Health (Aetna),FL,Aetna Better Health of Florida,Medicaid,expedited,6500.0,5199.0,79.98,1301.0,20.02,,,,,,21.0,67.0,31.34,1.52,1.0,2025-01-01,2025-12-31,2025_ABHFL_CMS_Web_Metrics_Provider_V2.pdf
+CVS Health (Aetna),FL,Aetna Better Health of Florida,Medicaid,total,49574.0,,,,,,,,,,,,,,,2025-01-01,2025-12-31,2025_ABHFL_CMS_Web_Metrics_Provider_V2.pdf
+CVS Health (Aetna),KY,Aetna Better Health of Kentucky,Medicaid,standard,123135.0,99181.0,80.55,23954.0,19.45,609.0,36.14,1685.0,,,81.0,127.0,63.78,1.99,2.0,2025-01-01,2025-12-31,2025_ABHKY_CMS_Web_Metrics_Provider.pdf
+CVS Health (Aetna),KY,Aetna Better Health of Kentucky,Medicaid,expedited,19329.0,16114.0,83.37,3215.0,16.63,,,,,,0.0,0.0,0.0,1.61,1.0,2025-01-01,2025-12-31,2025_ABHKY_CMS_Web_Metrics_Provider.pdf
+CVS Health (Aetna),KY,Aetna Better Health of Kentucky,Medicaid,total,142463.0,,,,,,,,,,,,,,,2025-01-01,2025-12-31,2025_ABHKY_CMS_Web_Metrics_Provider.pdf
+CVS Health (Aetna),MD,Aetna Better Health of Maryland,Medicaid,standard,16105.0,12367.0,76.79,3738.0,23.21,78.0,18.22,428.0,,,1372.0,2717.0,50.5,1.83,1.0,2025-01-01,2025-12-31,2025_ABHMD_CMS_Web_Metrics-Provider.pdf
+CVS Health (Aetna),MD,Aetna Better Health of Maryland,Medicaid,expedited,1473.0,1023.0,69.45,450.0,30.55,,,,,,59.0,109.0,54.13,1.32,1.0,2025-01-01,2025-12-31,2025_ABHMD_CMS_Web_Metrics-Provider.pdf
+CVS Health (Aetna),MD,Aetna Better Health of Maryland,Medicaid,total,17578.0,,,,,,,,,,,,,,,2025-01-01,2025-12-31,2025_ABHMD_CMS_Web_Metrics-Provider.pdf
+CVS Health (Aetna),OK,Aetna Better Health of Oklahoma,Medicaid,standard,64295.0,57340.0,89.18,6955.0,10.82,288.0,18.06,1594.0,,,2026.0,3035.0,66.75,1.91,2.0,2025-01-01,2025-12-31,2025_ABHOK_CMS_Web_Metrics_Provider.pdf
+CVS Health (Aetna),OK,Aetna Better Health of Oklahoma,Medicaid,expedited,1354.0,1055.0,77.92,299.0,22.08,,,,,,15.0,35.0,42.86,0.9,1.0,2025-01-01,2025-12-31,2025_ABHOK_CMS_Web_Metrics_Provider.pdf
+CVS Health (Aetna),OK,Aetna Better Health of Oklahoma,Medicaid,total,65649.0,,,,,,,,,,,,,,,2025-01-01,2025-12-31,2025_ABHOK_CMS_Web_Metrics_Provider.pdf
+CVS Health (Aetna),PA,Aetna Better Health Kids,CHIP,standard,5078.0,4171.0,82.14,907.0,17.86,68.0,44.44,153.0,,,23.0,5078.0,0.45,2.11,2.0,2025-01-01,2025-12-31,2025_ABHPA CHIP_CMS_Web_Metrics-Provider.pdf
+CVS Health (Aetna),PA,Aetna Better Health Kids,CHIP,expedited,56.0,43.0,76.79,13.0,23.21,,,,,,0.0,0.0,0.0,0.77,0.0,2025-01-01,2025-12-31,2025_ABHPA CHIP_CMS_Web_Metrics-Provider.pdf
+CVS Health (Aetna),PA,Aetna Better Health Kids,CHIP,total,5134.0,,,,,,,,,,,,,,,2025-01-01,2025-12-31,2025_ABHPA CHIP_CMS_Web_Metrics-Provider.pdf
+CVS Health (Aetna),TX,Aetna Better Health of Texas,Medicaid & CHIP,standard,41416.0,38229.0,92.3,3187.0,7.7,162.0,36.16,448.0,,,2977.0,4027.0,73.93,3.4,3.0,2025-01-01,2025-12-31,2025_ABHTX_CMS_Web_Metrics-Provider.pdf
+CVS Health (Aetna),TX,Aetna Better Health of Texas,Medicaid & CHIP,expedited,1972.0,1827.0,92.65,145.0,7.35,,,,,,148.0,206.0,71.84,1.83,1.0,2025-01-01,2025-12-31,2025_ABHTX_CMS_Web_Metrics-Provider.pdf
+CVS Health (Aetna),TX,Aetna Better Health of Texas,Medicaid & CHIP,total,43387.0,,,,,,,,,,,,,,,2025-01-01,2025-12-31,2025_ABHTX_CMS_Web_Metrics-Provider.pdf
+CVS Health (Aetna),VA,Aetna Better Health of Virginia,Medicaid,standard,107984.0,89468.0,82.85,18516.0,17.15,563.0,16.46,3420.0,,,,,,4.58,2.0,2025-01-01,2025-12-31,2025_ABHVA_CMS_Web_Metrics-Member and Provider.pdf
+CVS Health (Aetna),VA,Aetna Better Health of Virginia,Medicaid,expedited,38417.0,32771.0,85.3,5646.0,14.7,,,,,,,,,1.205,0.9583333333333334,2025-01-01,2025-12-31,2025_ABHVA_CMS_Web_Metrics-Member and Provider.pdf
+CVS Health (Aetna),VA,Aetna Better Health of Virginia,Medicaid,total,146401.0,,,,,,,,,,14.0,146401.0,0.01,,,2025-01-01,2025-12-31,2025_ABHVA_CMS_Web_Metrics-Member and Provider.pdf
+CVS Health (Aetna),WV,Aetna Better Health of West Virginia,Medicaid,standard,82698.0,66770.0,80.74,15928.0,19.26,185.0,25.76,718.0,,,0.0,0.0,0.0,2.21,2.0,2025-01-01,2025-12-31,2025_ABHWV_CMS_Web_Metrics-Provider_V2_remediated.pdf
+CVS Health (Aetna),WV,Aetna Better Health of West Virginia,Medicaid,expedited,1606.0,1314.0,81.82,292.0,18.18,,,,,,0.0,0.0,0.0,0.77,1.0,2025-01-01,2025-12-31,2025_ABHWV_CMS_Web_Metrics-Provider_V2_remediated.pdf
+CVS Health (Aetna),WV,Aetna Better Health of West Virginia,Medicaid,total,84304.0,,,,,,,,,,,,,,,2025-01-01,2025-12-31,2025_ABHWV_CMS_Web_Metrics-Provider_V2_remediated.pdf
+CVS Health (Aetna),OH,Aetna Better Health of Ohio - OhioRISE,Medicaid,standard,76069.0,65344.0,86.0,10725.0,14.0,159.0,51.0,309.0,150.0,49.0,0.0,0.0,0.0,4.0,3.0,2025-01-01,2025-12-31,OhioRise-FinalPDF.pdf
+CVS Health (Aetna),OH,Aetna Better Health of Ohio - OhioRISE,Medicaid,expedited,13960.0,13908.0,100.0,52.0,0.0,3.0,50.0,6.0,3.0,50.0,0.0,0.0,0.0,1.0,1.0,2025-01-01,2025-12-31,OhioRise-FinalPDF.pdf
+CVS Health (Aetna),OH,Aetna Better Health of Ohio - OhioRISE,Medicaid,total,90029.0,,,,,,,,,,,,,,,2025-01-01,2025-12-31,OhioRise-FinalPDF.pdf
+CVS Health (Aetna),MI,Aetna Better Health of Michigan,Medicaid,standard,18381.0,14313.0,77.87,4068.0,22.13,126.0,27.39,460.0,,,0.0,0.0,0.0,3.71,2.0,2025-01-01,2025-12-31,abhmi_2025_cms_web_metrics_provider.pdf
+CVS Health (Aetna),MI,Aetna Better Health of Michigan,Medicaid,expedited,1095.0,893.0,81.55,202.0,18.45,,,,,,0.0,0.0,0.0,1.0,1.0,2025-01-01,2025-12-31,abhmi_2025_cms_web_metrics_provider.pdf
+CVS Health (Aetna),MI,Aetna Better Health of Michigan,Medicaid,total,19476.0,,,,,,,,,,,,,,,2025-01-01,2025-12-31,abhmi_2025_cms_web_metrics_provider.pdf
+Elevance Health,AR,AR Medicaid,Medicaid,standard,,,95.8,,4.2,,27.8,,,,,,,3.0,2.0,2025-01-01,2025-12-31,ar_medicaid_priorauthsmetrics.pdf
+Elevance Health,AR,AR Medicaid,Medicaid,expedited,,,90.2,,9.8,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,ar_medicaid_priorauthsmetrics.pdf
+Elevance Health,AR,AR Medicaid,Medicaid,total,,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,ar_medicaid_priorauthsmetrics.pdf
+Elevance Health,CA,CA Medicaid,Medicaid,standard,,,97.4,,2.6,,34.1,,,,,,,3.0,1.0,2025-01-01,2025-12-31,ca_medicaid_priorauthsmetrics.pdf
+Elevance Health,CA,CA Medicaid,Medicaid,expedited,,,91.9,,8.1,,,,,,,,,2.0,1.0,2025-01-01,2025-12-31,ca_medicaid_priorauthsmetrics.pdf
+Elevance Health,CA,CA Medicaid,Medicaid,total,,,,,,,,,,,,,1.0,,,2025-01-01,2025-12-31,ca_medicaid_priorauthsmetrics.pdf
+Elevance Health,DC,DC Medicaid & Medicaid CHIP,Medicaid & CHIP,standard,,,91.1,,8.9,,61.9,,,,,,,3.0,3.0,2025-01-01,2025-12-31,dc_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,DC,DC Medicaid & Medicaid CHIP,Medicaid & CHIP,expedited,,,80.3,,19.7,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,dc_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,DC,DC Medicaid & Medicaid CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,0.3,,,2025-01-01,2025-12-31,dc_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,FL,FL CHIP,CHIP,standard,,,75.5,,24.5,,18.6,,,,,,,5.0,7.0,2025-01-01,2025-12-31,fl_chip_priorauthsmetrics.pdf
+Elevance Health,FL,FL CHIP,CHIP,expedited,,,81.0,,19.0,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,fl_chip_priorauthsmetrics.pdf
+Elevance Health,FL,FL CHIP,CHIP,total,,,,,,,,,,,,,0.5,,,2025-01-01,2025-12-31,fl_chip_priorauthsmetrics.pdf
+Elevance Health,FL,FL Medicaid,Medicaid,standard,,,88.0,,12.0,,35.7,,,,,,,1.0,5.0,2025-01-01,2025-12-31,fl_medicaid_priorauthsmetrics.pdf
+Elevance Health,FL,FL Medicaid,Medicaid,expedited,,,89.6,,10.4,,,,,,,,,1.0,2.0,2025-01-01,2025-12-31,fl_medicaid_priorauthsmetrics.pdf
+Elevance Health,FL,FL Medicaid,Medicaid,total,,,,,,,,,,,,,0.8,,,2025-01-01,2025-12-31,fl_medicaid_priorauthsmetrics.pdf
+Elevance Health,GA,GA Medicaid & Medicaid CHIP,Medicaid & CHIP,standard,,,88.0,,12.0,,50.7,,,,,,,2.0,1.0,2025-01-01,2025-12-31,ga_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,GA,GA Medicaid & Medicaid CHIP,Medicaid & CHIP,expedited,,,96.4,,3.6,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,ga_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,GA,GA Medicaid & Medicaid CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,ga_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,IA,IA Medicaid & Medicaid - CHIP,Medicaid & CHIP,standard,,,95.6,,4.4,,41.6,,,,,,,2.0,1.0,2025-01-01,2025-12-31,ia_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,IA,IA Medicaid & Medicaid - CHIP,Medicaid & CHIP,expedited,,,87.2,,12.8,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,ia_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,IA,IA Medicaid & Medicaid - CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,ia_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,IN,IN Medicaid (HCC),Medicaid,standard,102444.0,93212.0,91.0,9232.0,9.0,1295.0,50.8,2547.0,,,,,,1.0,1.0,2025-01-01,2025-12-31,in_PAMetrics_HCC_EN.pdf
+Elevance Health,IN,IN Medicaid (HCC),Medicaid,expedited,1692.0,1465.0,86.6,227.0,13.4,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,in_PAMetrics_HCC_EN.pdf
+Elevance Health,IN,IN Medicaid (HCC),Medicaid,total,104136.0,,,,,,,,,,0.0,,0.0,,,2025-01-01,2025-12-31,in_PAMetrics_HCC_EN.pdf
+Elevance Health,IN,IN Medicaid (HHW),Medicaid,standard,122312.0,114061.0,93.2,8251.0,6.8,914.0,49.4,1851.0,,,,,,1.0,1.0,2025-01-01,2025-12-31,in_PAMetrics_HHW_EN.pdf
+Elevance Health,IN,IN Medicaid (HHW),Medicaid,expedited,1078.0,921.0,85.4,157.0,14.6,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,in_PAMetrics_HHW_EN.pdf
+Elevance Health,IN,IN Medicaid (HHW),Medicaid,total,123390.0,,,,,,,,,,0.0,,0.0,,,2025-01-01,2025-12-31,in_PAMetrics_HHW_EN.pdf
+Elevance Health,IN,IN Medicaid (HIP),Medicaid,standard,425335.0,390769.0,91.9,34566.0,8.1,346.0,22.1,1567.0,,,,,,1.0,1.0,2025-01-01,2025-12-31,in_PAMetrics_HIP_EN.pdf
+Elevance Health,IN,IN Medicaid (HIP),Medicaid,expedited,6498.0,5721.0,88.0,777.0,12.0,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,in_PAMetrics_HIP_EN.pdf
+Elevance Health,IN,IN Medicaid (HIP),Medicaid,total,431833.0,,,,,,,,,,9.0,,0.0,,,2025-01-01,2025-12-31,in_PAMetrics_HIP_EN.pdf
+Elevance Health,IN,IN Medicaid (PathWays),Medicaid,standard,403669.0,397672.0,98.5,5997.0,1.5,564.0,61.37,919.0,,,,,,7.0,6.0,2025-01-01,2025-12-31,in_PAMetrics_Pathways_EN.pdf
+Elevance Health,IN,IN Medicaid (PathWays),Medicaid,expedited,2085.0,1853.0,89.0,232.0,11.0,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,in_PAMetrics_Pathways_EN.pdf
+Elevance Health,IN,IN Medicaid (PathWays),Medicaid,total,405754.0,,,,,,,,,,1.0,,0.0,,,2025-01-01,2025-12-31,in_PAMetrics_Pathways_EN.pdf
+Elevance Health,LA,LA Medicaid & Medicaid - CHIP,Medicaid & CHIP,standard,,,93.1,,6.9,,22.7,,,,,,,1.0,1.0,2025-01-01,2025-12-31,la_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,LA,LA Medicaid & Medicaid - CHIP,Medicaid & CHIP,expedited,,,90.1,,9.9,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,la_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,LA,LA Medicaid & Medicaid - CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,la_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,MD,MD Medicaid & Medicaid - CHIP,Medicaid & CHIP,standard,,,80.0,,20.0,,51.5,,,,,,,1.0,1.0,2025-01-01,2025-12-31,md_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,MD,MD Medicaid & Medicaid - CHIP,Medicaid & CHIP,expedited,,,84.8,,15.2,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,md_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,MD,MD Medicaid & Medicaid - CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,md_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,MO,MO Medicaid & Medicaid CHIP,Medicaid & CHIP,standard,,,90.7,,9.3,,37.6,,,,,,,1.0,1.0,2025-01-01,2025-12-31,mo_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,MO,MO Medicaid & Medicaid CHIP,Medicaid & CHIP,expedited,,,90.7,,9.3,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,mo_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,MO,MO Medicaid & Medicaid CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,1.4,,,2025-01-01,2025-12-31,mo_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,NC,NC Medicaid,Medicaid,standard,,,83.4,,16.6,,28.6,,,,,,,3.0,1.0,2025-01-01,2025-12-31,nc_medicaid_priorauthsmetrics.pdf
+Elevance Health,NC,NC Medicaid,Medicaid,expedited,,,61.4,,38.6,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,nc_medicaid_priorauthsmetrics.pdf
+Elevance Health,NC,NC Medicaid,Medicaid,total,,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,nc_medicaid_priorauthsmetrics.pdf
+Elevance Health,NJ,NJ Medicaid & Medicaid CHIP,Medicaid & CHIP,standard,,,89.7,,10.3,,41.6,,,,,,,5.0,1.0,2025-01-01,2025-12-31,nj_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,NJ,NJ Medicaid & Medicaid CHIP,Medicaid & CHIP,expedited,,,93.0,,7.0,,,,,,,,,2.0,1.0,2025-01-01,2025-12-31,nj_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,NJ,NJ Medicaid & Medicaid CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,1.6,,,2025-01-01,2025-12-31,nj_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,NV,NV Medicaid & Medicaid - CHIP,Medicaid & CHIP,standard,,,83.6,,16.4,,30.4,,,,,,,3.0,1.0,2025-01-01,2025-12-31,nv_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,NV,NV Medicaid & Medicaid - CHIP,Medicaid & CHIP,expedited,,,84.9,,15.1,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,nv_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,NV,NV Medicaid & Medicaid - CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,0.2,,,2025-01-01,2025-12-31,nv_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,NY,"NY CHIP (G0606 Anthem HP, LLC)",CHIP,standard,,,88.8,,11.6,,42.5,,,,,,,3.0,1.0,2025-01-01,2025-12-31,ny_chip_priorauthsmetrics.pdf
+Elevance Health,NY,"NY CHIP (G0606 Anthem HP, LLC)",CHIP,expedited,,,90.6,,9.4,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,ny_chip_priorauthsmetrics.pdf
+Elevance Health,NY,"NY CHIP (G0606 Anthem HP, LLC)",CHIP,total,,,,,,,,,,,,,0.7,,,2025-01-01,2025-12-31,ny_chip_priorauthsmetrics.pdf
+Elevance Health,NY,"NY Medicaid (G0606 Anthem HP, LLC)",Medicaid,standard,,,98.8,,1.2,,40.2,,,,,,,1.0,1.0,2025-01-01,2025-12-31,ny_medicaid_priorauthsmetrics.pdf
+Elevance Health,NY,"NY Medicaid (G0606 Anthem HP, LLC)",Medicaid,expedited,,,81.6,,18.4,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,ny_medicaid_priorauthsmetrics.pdf
+Elevance Health,NY,"NY Medicaid (G0606 Anthem HP, LLC)",Medicaid,total,,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,ny_medicaid_priorauthsmetrics.pdf
+Elevance Health,TN,TN Medicaid & Medicaid - CHIP,Medicaid & CHIP,standard,,,91.5,,8.5,,19.5,,,,,,,3.0,1.0,2025-01-01,2025-12-31,tn_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,TN,TN Medicaid & Medicaid - CHIP,Medicaid & CHIP,expedited,,,90.3,,9.7,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,tn_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,TN,TN Medicaid & Medicaid - CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,tn_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,TX,TX Medicaid & Medicaid - CHIP,Medicaid & CHIP,standard,,,91.4,,8.6,,31.4,,,,,,,1.0,1.0,2025-01-01,2025-12-31,tx_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,TX,TX Medicaid & Medicaid - CHIP,Medicaid & CHIP,expedited,,,94.5,,5.5,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,tx_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,TX,TX Medicaid & Medicaid - CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,4.8,,,2025-01-01,2025-12-31,tx_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,VA,VA Medicaid & Medicaid - CHIP,Medicaid & CHIP,standard,,,88.9,,11.1,,28.3,,,,,,,3.0,1.0,2025-01-01,2025-12-31,va_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,VA,VA Medicaid & Medicaid - CHIP,Medicaid & CHIP,expedited,,,93.0,,7.0,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,va_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,VA,VA Medicaid & Medicaid - CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,1.9,,,2025-01-01,2025-12-31,va_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,WA,WA Medicaid & Medicaid - CHIP,Medicaid & CHIP,standard,67795.0,,89.7,,10.3,,27.9,,,,,,,2.0,1.0,2025-01-01,2025-12-31,wa_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,WA,WA Medicaid & Medicaid - CHIP,Medicaid & CHIP,expedited,4385.0,,95.7,,4.3,,,,,,,,,2.0,1.0,2025-01-01,2025-12-31,wa_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,WA,WA Medicaid & Medicaid - CHIP,Medicaid & CHIP,total,72180.0,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,wa_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,WI,WI Medicaid -BadgerCare,Medicaid,standard,,,89.8,,10.2,,39.4,,,,,,0.0,4.0,2.0,2025-01-01,2025-12-31,wi_medicaid_badgercare_priorauthsmetrics.pdf
+Elevance Health,WI,WI Medicaid -BadgerCare,Medicaid,expedited,,,94.6,,5.4,,,,,,,,0.0,1.0,1.0,2025-01-01,2025-12-31,wi_medicaid_badgercare_priorauthsmetrics.pdf
+Elevance Health,WI,WI Medicaid -BadgerCare,Medicaid,total,,,,,,,,,,,,,,,,2025-01-01,2025-12-31,wi_medicaid_badgercare_priorauthsmetrics.pdf
+Elevance Health,WI,WI Medicaid-SSI,Medicaid,standard,,,72.5,,27.5,,41.1,,,,,,0.0,4.0,4.0,2025-01-01,2025-12-31,wi_medicaid_ssi_priorauthsmetrics.pdf
+Elevance Health,WI,WI Medicaid-SSI,Medicaid,expedited,,,95.3,,4.7,,,,,,,,0.0,1.0,1.0,2025-01-01,2025-12-31,wi_medicaid_ssi_priorauthsmetrics.pdf
+Elevance Health,WI,WI Medicaid-SSI,Medicaid,total,,,,,,,,,,,,,,,,2025-01-01,2025-12-31,wi_medicaid_ssi_priorauthsmetrics.pdf
+Elevance Health,WV,WV Medicaid & Medicaid - CHIP,Medicaid & CHIP,standard,,,82.4,,17.6,,26.9,,,,,,,2.0,1.0,2025-01-01,2025-12-31,wv_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,WV,WV Medicaid & Medicaid - CHIP,Medicaid & CHIP,expedited,,,93.1,,6.9,,,,,,,,,2.0,1.0,2025-01-01,2025-12-31,wv_medicaid_chip_priorauthsmetrics.pdf
+Elevance Health,WV,WV Medicaid & Medicaid - CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,wv_medicaid_chip_priorauthsmetrics.pdf
 UnitedHealthcare,AZ,Arizona Developmental Disabilities Program,Medicaid,expedited,615.0,572.0,93.0,43.0,7.0,3.0,100.0,,40.0,6.5,,,,0.0,0.6,2025-01-01,2025-12-31,CMS-Interoperability-Medicaid-2025.pdf
 UnitedHealthcare,AZ,Arizona Developmental Disabilities Program,Medicaid,standard,10440.0,9424.0,90.3,1016.0,9.7,89.0,100.0,,927.0,8.9,,,,5.0,5.2,2025-01-01,2025-12-31,CMS-Interoperability-Medicaid-2025.pdf
 UnitedHealthcare,AZ,Arizona Developmental Disabilities Program,Medicaid,total,11055.0,9996.0,90.4,1059.0,9.6,92.0,100.0,,967.0,8.7,,,,,,2025-01-01,2025-12-31,CMS-Interoperability-Medicaid-2025.pdf
@@ -131,114 +239,3 @@ UnitedHealthcare,WA,Washington Apple Health,Medicaid,total,43873.0,39864.0,90.9,
 UnitedHealthcare,WI,Wisconsin Medicaid,Medicaid,expedited,7784.0,7525.0,96.7,259.0,3.3,15.0,93.8,,244.0,3.1,,,,0.0,0.7,2025-01-01,2025-12-31,CMS-Interoperability-Medicaid-2025.pdf
 UnitedHealthcare,WI,Wisconsin Medicaid,Medicaid,standard,80913.0,74642.0,92.2,6271.0,7.8,183.0,98.9,,6088.0,7.5,,,,0.0,0.9,2025-01-01,2025-12-31,CMS-Interoperability-Medicaid-2025.pdf
 UnitedHealthcare,WI,Wisconsin Medicaid,Medicaid,total,88697.0,82167.0,92.6,6530.0,7.4,198.0,98.5,,6332.0,7.1,,,,,,2025-01-01,2025-12-31,CMS-Interoperability-Medicaid-2025.pdf
-CVS Health (Aetna),FL,Aetna Better Health of Florida,Medicaid,standard,43074.0,33435.0,77.62,9639.0,22.38,432.0,24.33,1775.0,,,600.0,1513.0,39.66,3.05,2.0,2025-01-01,2025-12-31,2025_ABHFL_CMS_Web_Metrics_Provider_V2.pdf
-CVS Health (Aetna),FL,Aetna Better Health of Florida,Medicaid,expedited,6500.0,5199.0,79.98,1301.0,20.02,,,,,,21.0,67.0,31.34,1.52,1.0,2025-01-01,2025-12-31,2025_ABHFL_CMS_Web_Metrics_Provider_V2.pdf
-CVS Health (Aetna),FL,Aetna Better Health of Florida,Medicaid,total,49574.0,,,,,,,,,,,,,,,2025-01-01,2025-12-31,2025_ABHFL_CMS_Web_Metrics_Provider_V2.pdf
-CVS Health (Aetna),KY,Aetna Better Health of Kentucky,Medicaid,standard,123135.0,99181.0,80.55,23954.0,19.45,609.0,36.14,1685.0,,,81.0,127.0,63.78,1.99,2.0,2025-01-01,2025-12-31,2025_ABHKY_CMS_Web_Metrics_Provider.pdf
-CVS Health (Aetna),KY,Aetna Better Health of Kentucky,Medicaid,expedited,19329.0,16114.0,83.37,3215.0,16.63,,,,,,0.0,0.0,0.0,1.61,1.0,2025-01-01,2025-12-31,2025_ABHKY_CMS_Web_Metrics_Provider.pdf
-CVS Health (Aetna),KY,Aetna Better Health of Kentucky,Medicaid,total,142463.0,,,,,,,,,,,,,,,2025-01-01,2025-12-31,2025_ABHKY_CMS_Web_Metrics_Provider.pdf
-CVS Health (Aetna),MD,Aetna Better Health of Maryland,Medicaid,standard,16105.0,12367.0,76.79,3738.0,23.21,78.0,18.22,428.0,,,1372.0,2717.0,50.5,1.83,1.0,2025-01-01,2025-12-31,2025_ABHMD_CMS_Web_Metrics-Provider.pdf
-CVS Health (Aetna),MD,Aetna Better Health of Maryland,Medicaid,expedited,1473.0,1023.0,69.45,450.0,30.55,,,,,,59.0,109.0,54.13,1.32,1.0,2025-01-01,2025-12-31,2025_ABHMD_CMS_Web_Metrics-Provider.pdf
-CVS Health (Aetna),MD,Aetna Better Health of Maryland,Medicaid,total,17578.0,,,,,,,,,,,,,,,2025-01-01,2025-12-31,2025_ABHMD_CMS_Web_Metrics-Provider.pdf
-CVS Health (Aetna),OK,Aetna Better Health of Oklahoma,Medicaid,standard,64295.0,57340.0,89.18,6955.0,10.82,288.0,18.06,1594.0,,,2026.0,3035.0,66.75,1.91,2.0,2025-01-01,2025-12-31,2025_ABHOK_CMS_Web_Metrics_Provider.pdf
-CVS Health (Aetna),OK,Aetna Better Health of Oklahoma,Medicaid,expedited,1354.0,1055.0,77.92,299.0,22.08,,,,,,15.0,35.0,42.86,0.9,1.0,2025-01-01,2025-12-31,2025_ABHOK_CMS_Web_Metrics_Provider.pdf
-CVS Health (Aetna),OK,Aetna Better Health of Oklahoma,Medicaid,total,65649.0,,,,,,,,,,,,,,,2025-01-01,2025-12-31,2025_ABHOK_CMS_Web_Metrics_Provider.pdf
-CVS Health (Aetna),PA,Aetna Better Health Kids,CHIP,standard,5078.0,4171.0,82.14,907.0,17.86,68.0,44.44,153.0,,,23.0,5078.0,0.45,2.11,2.0,2025-01-01,2025-12-31,2025_ABHPA CHIP_CMS_Web_Metrics-Provider.pdf
-CVS Health (Aetna),PA,Aetna Better Health Kids,CHIP,expedited,56.0,43.0,76.79,13.0,23.21,,,,,,0.0,0.0,0.0,0.77,0.0,2025-01-01,2025-12-31,2025_ABHPA CHIP_CMS_Web_Metrics-Provider.pdf
-CVS Health (Aetna),PA,Aetna Better Health Kids,CHIP,total,5134.0,,,,,,,,,,,,,,,2025-01-01,2025-12-31,2025_ABHPA CHIP_CMS_Web_Metrics-Provider.pdf
-CVS Health (Aetna),TX,Aetna Better Health of Texas,Medicaid & CHIP,standard,41416.0,38229.0,92.3,3187.0,7.7,162.0,36.16,448.0,,,2977.0,4027.0,73.93,3.4,3.0,2025-01-01,2025-12-31,2025_ABHTX_CMS_Web_Metrics-Provider.pdf
-CVS Health (Aetna),TX,Aetna Better Health of Texas,Medicaid & CHIP,expedited,1972.0,1827.0,92.65,145.0,7.35,,,,,,148.0,206.0,71.84,1.83,1.0,2025-01-01,2025-12-31,2025_ABHTX_CMS_Web_Metrics-Provider.pdf
-CVS Health (Aetna),TX,Aetna Better Health of Texas,Medicaid & CHIP,total,43387.0,,,,,,,,,,,,,,,2025-01-01,2025-12-31,2025_ABHTX_CMS_Web_Metrics-Provider.pdf
-CVS Health (Aetna),VA,Aetna Better Health of Virginia,Medicaid,standard,107984.0,89468.0,82.85,18516.0,17.15,563.0,16.46,3420.0,,,,,,4.58,2.0,2025-01-01,2025-12-31,2025_ABHVA_CMS_Web_Metrics-Member and Provider.pdf
-CVS Health (Aetna),VA,Aetna Better Health of Virginia,Medicaid,expedited,38417.0,32771.0,85.3,5646.0,14.7,,,,,,,,,1.205,0.9583333333333334,2025-01-01,2025-12-31,2025_ABHVA_CMS_Web_Metrics-Member and Provider.pdf
-CVS Health (Aetna),VA,Aetna Better Health of Virginia,Medicaid,total,146401.0,,,,,,,,,,14.0,146401.0,0.01,,,2025-01-01,2025-12-31,2025_ABHVA_CMS_Web_Metrics-Member and Provider.pdf
-CVS Health (Aetna),WV,Aetna Better Health of West Virginia,Medicaid,standard,82698.0,66770.0,80.74,15928.0,19.26,185.0,25.76,718.0,,,0.0,0.0,0.0,2.21,2.0,2025-01-01,2025-12-31,2025_ABHWV_CMS_Web_Metrics-Provider_V2_remediated.pdf
-CVS Health (Aetna),WV,Aetna Better Health of West Virginia,Medicaid,expedited,1606.0,1314.0,81.82,292.0,18.18,,,,,,0.0,0.0,0.0,0.77,1.0,2025-01-01,2025-12-31,2025_ABHWV_CMS_Web_Metrics-Provider_V2_remediated.pdf
-CVS Health (Aetna),WV,Aetna Better Health of West Virginia,Medicaid,total,84304.0,,,,,,,,,,,,,,,2025-01-01,2025-12-31,2025_ABHWV_CMS_Web_Metrics-Provider_V2_remediated.pdf
-CVS Health (Aetna),OH,Aetna Better Health of Ohio - OhioRISE,Medicaid,standard,76069.0,65344.0,86.0,10725.0,14.0,159.0,51.0,309.0,150.0,49.0,0.0,0.0,0.0,4.0,3.0,2025-01-01,2025-12-31,OhioRise-FinalPDF.pdf
-CVS Health (Aetna),OH,Aetna Better Health of Ohio - OhioRISE,Medicaid,expedited,13960.0,13908.0,100.0,52.0,0.0,3.0,50.0,6.0,3.0,50.0,0.0,0.0,0.0,1.0,1.0,2025-01-01,2025-12-31,OhioRise-FinalPDF.pdf
-CVS Health (Aetna),OH,Aetna Better Health of Ohio - OhioRISE,Medicaid,total,90029.0,,,,,,,,,,,,,,,2025-01-01,2025-12-31,OhioRise-FinalPDF.pdf
-CVS Health (Aetna),MI,Aetna Better Health of Michigan,Medicaid,standard,18381.0,14313.0,77.87,4068.0,22.13,126.0,27.39,460.0,,,0.0,0.0,0.0,3.71,2.0,2025-01-01,2025-12-31,abhmi_2025_cms_web_metrics_provider.pdf
-CVS Health (Aetna),MI,Aetna Better Health of Michigan,Medicaid,expedited,1095.0,893.0,81.55,202.0,18.45,,,,,,0.0,0.0,0.0,1.0,1.0,2025-01-01,2025-12-31,abhmi_2025_cms_web_metrics_provider.pdf
-CVS Health (Aetna),MI,Aetna Better Health of Michigan,Medicaid,total,19476.0,,,,,,,,,,,,,,,2025-01-01,2025-12-31,abhmi_2025_cms_web_metrics_provider.pdf
-CVS Health (Aetna),OH,Aetna Better Health of Ohio (Medicare-Medicaid),Medicare-Medicaid (MMP),standard,,,89.21,,10.79,,29.94,,,,,,,3.89,3.0,2025-01-01,2025-12-31,abhoh_PA_metric_reporting_template_MA_v3_Approved_H7172.pdf
-CVS Health (Aetna),OH,Aetna Better Health of Ohio (Medicare-Medicaid),Medicare-Medicaid (MMP),expedited,,,95.44,,4.56,,,,,,,,,0.84,1.0,2025-01-01,2025-12-31,abhoh_PA_metric_reporting_template_MA_v3_Approved_H7172.pdf
-CVS Health (Aetna),OH,Aetna Better Health of Ohio (Medicare-Medicaid),Medicare-Medicaid (MMP),total,,,,,,,,,,,,,,,,2025-01-01,2025-12-31,abhoh_PA_metric_reporting_template_MA_v3_Approved_H7172.pdf
-Elevance Health,AR,AR Medicaid,Medicaid,standard,,,95.8,,4.2,,27.8,,,,,,,3.0,2.0,2025-01-01,2025-12-31,ar_medicaid_priorauthsmetrics.pdf
-Elevance Health,AR,AR Medicaid,Medicaid,expedited,,,90.2,,9.8,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,ar_medicaid_priorauthsmetrics.pdf
-Elevance Health,AR,AR Medicaid,Medicaid,total,,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,ar_medicaid_priorauthsmetrics.pdf
-Elevance Health,CA,CA Medicaid,Medicaid,standard,,,97.4,,2.6,,34.1,,,,,,,3.0,1.0,2025-01-01,2025-12-31,ca_medicaid_priorauthsmetrics.pdf
-Elevance Health,CA,CA Medicaid,Medicaid,expedited,,,91.9,,8.1,,,,,,,,,2.0,1.0,2025-01-01,2025-12-31,ca_medicaid_priorauthsmetrics.pdf
-Elevance Health,CA,CA Medicaid,Medicaid,total,,,,,,,,,,,,,1.0,,,2025-01-01,2025-12-31,ca_medicaid_priorauthsmetrics.pdf
-Elevance Health,DC,DC Medicaid & Medicaid CHIP,Medicaid & CHIP,standard,,,91.1,,8.9,,61.9,,,,,,,3.0,3.0,2025-01-01,2025-12-31,dc_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,DC,DC Medicaid & Medicaid CHIP,Medicaid & CHIP,expedited,,,80.3,,19.7,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,dc_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,DC,DC Medicaid & Medicaid CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,0.3,,,2025-01-01,2025-12-31,dc_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,FL,FL CHIP,CHIP,standard,,,75.5,,24.5,,18.6,,,,,,,5.0,7.0,2025-01-01,2025-12-31,fl_chip_priorauthsmetrics.pdf
-Elevance Health,FL,FL CHIP,CHIP,expedited,,,81.0,,19.0,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,fl_chip_priorauthsmetrics.pdf
-Elevance Health,FL,FL CHIP,CHIP,total,,,,,,,,,,,,,0.5,,,2025-01-01,2025-12-31,fl_chip_priorauthsmetrics.pdf
-Elevance Health,FL,FL Medicaid,Medicaid,standard,,,88.0,,12.0,,35.7,,,,,,,1.0,5.0,2025-01-01,2025-12-31,fl_medicaid_priorauthsmetrics.pdf
-Elevance Health,FL,FL Medicaid,Medicaid,expedited,,,89.6,,10.4,,,,,,,,,1.0,2.0,2025-01-01,2025-12-31,fl_medicaid_priorauthsmetrics.pdf
-Elevance Health,FL,FL Medicaid,Medicaid,total,,,,,,,,,,,,,0.8,,,2025-01-01,2025-12-31,fl_medicaid_priorauthsmetrics.pdf
-Elevance Health,GA,GA Medicaid & Medicaid CHIP,Medicaid & CHIP,standard,,,88.0,,12.0,,50.7,,,,,,,2.0,1.0,2025-01-01,2025-12-31,ga_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,GA,GA Medicaid & Medicaid CHIP,Medicaid & CHIP,expedited,,,96.4,,3.6,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,ga_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,GA,GA Medicaid & Medicaid CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,ga_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,IA,IA Medicaid & Medicaid - CHIP,Medicaid & CHIP,standard,,,95.6,,4.4,,41.6,,,,,,,2.0,1.0,2025-01-01,2025-12-31,ia_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,IA,IA Medicaid & Medicaid - CHIP,Medicaid & CHIP,expedited,,,87.2,,12.8,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,ia_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,IA,IA Medicaid & Medicaid - CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,ia_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,IN,IN Medicaid (HCC),Medicaid,standard,102444.0,93212.0,91.0,9232.0,9.0,1295.0,50.8,2547.0,,,,,,1.0,1.0,2025-01-01,2025-12-31,in_PAMetrics_HCC_EN.pdf
-Elevance Health,IN,IN Medicaid (HCC),Medicaid,expedited,1692.0,1465.0,86.6,227.0,13.4,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,in_PAMetrics_HCC_EN.pdf
-Elevance Health,IN,IN Medicaid (HCC),Medicaid,total,104136.0,,,,,,,,,,0.0,,0.0,,,2025-01-01,2025-12-31,in_PAMetrics_HCC_EN.pdf
-Elevance Health,IN,IN Medicaid (HHW),Medicaid,standard,122312.0,114061.0,93.2,8251.0,6.8,914.0,49.4,1851.0,,,,,,1.0,1.0,2025-01-01,2025-12-31,in_PAMetrics_HHW_EN.pdf
-Elevance Health,IN,IN Medicaid (HHW),Medicaid,expedited,1078.0,921.0,85.4,157.0,14.6,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,in_PAMetrics_HHW_EN.pdf
-Elevance Health,IN,IN Medicaid (HHW),Medicaid,total,123390.0,,,,,,,,,,0.0,,0.0,,,2025-01-01,2025-12-31,in_PAMetrics_HHW_EN.pdf
-Elevance Health,IN,IN Medicaid (HIP),Medicaid,standard,425335.0,390769.0,91.9,34566.0,8.1,346.0,22.1,1567.0,,,,,,1.0,1.0,2025-01-01,2025-12-31,in_PAMetrics_HIP_EN.pdf
-Elevance Health,IN,IN Medicaid (HIP),Medicaid,expedited,6498.0,5721.0,88.0,777.0,12.0,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,in_PAMetrics_HIP_EN.pdf
-Elevance Health,IN,IN Medicaid (HIP),Medicaid,total,431833.0,,,,,,,,,,9.0,,0.0,,,2025-01-01,2025-12-31,in_PAMetrics_HIP_EN.pdf
-Elevance Health,IN,IN Medicaid (PathWays),Medicaid,standard,403669.0,397672.0,98.5,5997.0,1.5,564.0,61.37,919.0,,,,,,7.0,6.0,2025-01-01,2025-12-31,in_PAMetrics_Pathways_EN.pdf
-Elevance Health,IN,IN Medicaid (PathWays),Medicaid,expedited,2085.0,1853.0,89.0,232.0,11.0,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,in_PAMetrics_Pathways_EN.pdf
-Elevance Health,IN,IN Medicaid (PathWays),Medicaid,total,405754.0,,,,,,,,,,1.0,,0.0,,,2025-01-01,2025-12-31,in_PAMetrics_Pathways_EN.pdf
-Elevance Health,LA,LA Medicaid & Medicaid - CHIP,Medicaid & CHIP,standard,,,93.1,,6.9,,22.7,,,,,,,1.0,1.0,2025-01-01,2025-12-31,la_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,LA,LA Medicaid & Medicaid - CHIP,Medicaid & CHIP,expedited,,,90.1,,9.9,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,la_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,LA,LA Medicaid & Medicaid - CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,la_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,MD,MD Medicaid & Medicaid - CHIP,Medicaid & CHIP,standard,,,80.0,,20.0,,51.5,,,,,,,1.0,1.0,2025-01-01,2025-12-31,md_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,MD,MD Medicaid & Medicaid - CHIP,Medicaid & CHIP,expedited,,,84.8,,15.2,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,md_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,MD,MD Medicaid & Medicaid - CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,md_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,MO,MO Medicaid & Medicaid CHIP,Medicaid & CHIP,standard,,,90.7,,9.3,,37.6,,,,,,,1.0,1.0,2025-01-01,2025-12-31,mo_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,MO,MO Medicaid & Medicaid CHIP,Medicaid & CHIP,expedited,,,90.7,,9.3,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,mo_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,MO,MO Medicaid & Medicaid CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,1.4,,,2025-01-01,2025-12-31,mo_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,NC,NC Medicaid,Medicaid,standard,,,83.4,,16.6,,28.6,,,,,,,3.0,1.0,2025-01-01,2025-12-31,nc_medicaid_priorauthsmetrics.pdf
-Elevance Health,NC,NC Medicaid,Medicaid,expedited,,,61.4,,38.6,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,nc_medicaid_priorauthsmetrics.pdf
-Elevance Health,NC,NC Medicaid,Medicaid,total,,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,nc_medicaid_priorauthsmetrics.pdf
-Elevance Health,NJ,NJ Medicaid & Medicaid CHIP,Medicaid & CHIP,standard,,,89.7,,10.3,,41.6,,,,,,,5.0,1.0,2025-01-01,2025-12-31,nj_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,NJ,NJ Medicaid & Medicaid CHIP,Medicaid & CHIP,expedited,,,93.0,,7.0,,,,,,,,,2.0,1.0,2025-01-01,2025-12-31,nj_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,NJ,NJ Medicaid & Medicaid CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,1.6,,,2025-01-01,2025-12-31,nj_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,NV,NV Medicaid & Medicaid - CHIP,Medicaid & CHIP,standard,,,83.6,,16.4,,30.4,,,,,,,3.0,1.0,2025-01-01,2025-12-31,nv_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,NV,NV Medicaid & Medicaid - CHIP,Medicaid & CHIP,expedited,,,84.9,,15.1,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,nv_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,NV,NV Medicaid & Medicaid - CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,0.2,,,2025-01-01,2025-12-31,nv_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,NY,"NY CHIP (G0606 Anthem HP, LLC)",CHIP,standard,,,88.8,,11.6,,42.5,,,,,,,3.0,1.0,2025-01-01,2025-12-31,ny_chip_priorauthsmetrics.pdf
-Elevance Health,NY,"NY CHIP (G0606 Anthem HP, LLC)",CHIP,expedited,,,90.6,,9.4,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,ny_chip_priorauthsmetrics.pdf
-Elevance Health,NY,"NY CHIP (G0606 Anthem HP, LLC)",CHIP,total,,,,,,,,,,,,,0.7,,,2025-01-01,2025-12-31,ny_chip_priorauthsmetrics.pdf
-Elevance Health,NY,"NY Medicaid (G0606 Anthem HP, LLC)",Medicaid,standard,,,98.8,,1.2,,40.2,,,,,,,1.0,1.0,2025-01-01,2025-12-31,ny_medicaid_priorauthsmetrics.pdf
-Elevance Health,NY,"NY Medicaid (G0606 Anthem HP, LLC)",Medicaid,expedited,,,81.6,,18.4,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,ny_medicaid_priorauthsmetrics.pdf
-Elevance Health,NY,"NY Medicaid (G0606 Anthem HP, LLC)",Medicaid,total,,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,ny_medicaid_priorauthsmetrics.pdf
-Elevance Health,TN,TN Medicaid & Medicaid - CHIP,Medicaid & CHIP,standard,,,91.5,,8.5,,19.5,,,,,,,3.0,1.0,2025-01-01,2025-12-31,tn_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,TN,TN Medicaid & Medicaid - CHIP,Medicaid & CHIP,expedited,,,90.3,,9.7,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,tn_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,TN,TN Medicaid & Medicaid - CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,tn_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,TX,TX Medicaid & Medicaid - CHIP,Medicaid & CHIP,standard,,,91.4,,8.6,,31.4,,,,,,,1.0,1.0,2025-01-01,2025-12-31,tx_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,TX,TX Medicaid & Medicaid - CHIP,Medicaid & CHIP,expedited,,,94.5,,5.5,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,tx_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,TX,TX Medicaid & Medicaid - CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,4.8,,,2025-01-01,2025-12-31,tx_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,VA,VA Medicaid & Medicaid - CHIP,Medicaid & CHIP,standard,,,88.9,,11.1,,28.3,,,,,,,3.0,1.0,2025-01-01,2025-12-31,va_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,VA,VA Medicaid & Medicaid - CHIP,Medicaid & CHIP,expedited,,,93.0,,7.0,,,,,,,,,1.0,1.0,2025-01-01,2025-12-31,va_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,VA,VA Medicaid & Medicaid - CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,1.9,,,2025-01-01,2025-12-31,va_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,WA,WA Medicaid & Medicaid - CHIP,Medicaid & CHIP,standard,67795.0,,89.7,,10.3,,27.9,,,,,,,2.0,1.0,2025-01-01,2025-12-31,wa_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,WA,WA Medicaid & Medicaid - CHIP,Medicaid & CHIP,expedited,4385.0,,95.7,,4.3,,,,,,,,,2.0,1.0,2025-01-01,2025-12-31,wa_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,WA,WA Medicaid & Medicaid - CHIP,Medicaid & CHIP,total,72180.0,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,wa_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,WI,WI Medicaid -BadgerCare,Medicaid,standard,,,89.8,,10.2,,39.4,,,,,,0.0,4.0,2.0,2025-01-01,2025-12-31,wi_medicaid_badgercare_priorauthsmetrics.pdf
-Elevance Health,WI,WI Medicaid -BadgerCare,Medicaid,expedited,,,94.6,,5.4,,,,,,,,0.0,1.0,1.0,2025-01-01,2025-12-31,wi_medicaid_badgercare_priorauthsmetrics.pdf
-Elevance Health,WI,WI Medicaid -BadgerCare,Medicaid,total,,,,,,,,,,,,,,,,2025-01-01,2025-12-31,wi_medicaid_badgercare_priorauthsmetrics.pdf
-Elevance Health,WI,WI Medicaid-SSI,Medicaid,standard,,,72.5,,27.5,,41.1,,,,,,0.0,4.0,4.0,2025-01-01,2025-12-31,wi_medicaid_ssi_priorauthsmetrics.pdf
-Elevance Health,WI,WI Medicaid-SSI,Medicaid,expedited,,,95.3,,4.7,,,,,,,,0.0,1.0,1.0,2025-01-01,2025-12-31,wi_medicaid_ssi_priorauthsmetrics.pdf
-Elevance Health,WI,WI Medicaid-SSI,Medicaid,total,,,,,,,,,,,,,,,,2025-01-01,2025-12-31,wi_medicaid_ssi_priorauthsmetrics.pdf
-Elevance Health,WV,WV Medicaid & Medicaid - CHIP,Medicaid & CHIP,standard,,,82.4,,17.6,,26.9,,,,,,,2.0,1.0,2025-01-01,2025-12-31,wv_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,WV,WV Medicaid & Medicaid - CHIP,Medicaid & CHIP,expedited,,,93.1,,6.9,,,,,,,,,2.0,1.0,2025-01-01,2025-12-31,wv_medicaid_chip_priorauthsmetrics.pdf
-Elevance Health,WV,WV Medicaid & Medicaid - CHIP,Medicaid & CHIP,total,,,,,,,,,,,,,0.0,,,2025-01-01,2025-12-31,wv_medicaid_chip_priorauthsmetrics.pdf
