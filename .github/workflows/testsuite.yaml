@@ -47,5 +47,7 @@ jobs:
       - name: Lint with Ruff
         run : ruff check
 
-      - name: Run Tests
-        run: pytest
+      - name: Run Tests with coverage
+        # --cov measures which lines of the installed authandeffect package the
+        # tests run; term-missing also lists the line numbers that never ran.
+        run: pytest --cov=authandeffect --cov-report=term-missing
