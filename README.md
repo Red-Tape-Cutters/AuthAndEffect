@@ -83,11 +83,12 @@ The [`examples/`](examples/) folder has two complete, runnable scripts (make sur
 python examples/medicaid_example.py
 python examples/state_map_example.py
 ```
+# Team Members and Contributions
 
-# Team Members
-- Xiangyuan (Sean) Su (@xsu14159)
-- Ruihan Qin (@Helenquinn)
-- Sharareh Koufigar (@koufigar)
+This was a very collaborative project, and we all started with about the same level of software development experience, which made the experience more fun. Everyone contributed to the design and to decisions about the final result. In the end, each of us focused on one part of the project:
+- **Xiangyuan (Sean) Su** built the final PDF parser that turns the three insurers' reports into one table.
+- **Ruihan Qin** built the interactive state map visualization.
+- **Sharareh Koufigar** led the documentation and testing.
 
 # Use of GenAI
 We used Anthropic's Claude (through Claude Code and the Claude app) throughout this project. Since none of us came in with strong software development experience, Claude wrote most of the code, and working alongside it was a big part of how we learned.
@@ -100,5 +101,8 @@ We used Anthropic's Claude (through Claude Code and the Claude app) throughout t
 **What we used Claude for:**
 - Writing most of the package code
 - Researching PDF-parsing libraries for our technology review
+- Checking the grammar and flow of this README
  ## For Our Graders
 Our HW3 tests were based on two separate parsers we built for UnitedHealthcare's and Elevance's Medicare Advantage reports. While working on them, we realized that Medicare Advantage reports had nuances that made them harder to handle, so we switched our focus to Medicaid plans. That's why the parser source code includes `elevance.py` and `uhc.py` (used for HW3) alongside `medicaid.py`, our final parser.
+
+Thank you for such a fun and informative class! Learned a ton (heart emoji)
